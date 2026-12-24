@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+examples/*.html
+examples/denials.csv
+.pytest_cache/
+.coverage
