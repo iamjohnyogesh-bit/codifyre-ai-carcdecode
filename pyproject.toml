@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "carcdecode"
+version = "1.0.0"
+description = "Decode CARC and RARC denial codes into plain English, with the usual fix and the money by category. Codifyre AI."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Yogesh Ramasubbu"}]
+keywords = ["revenue-cycle-management", "denials", "carc", "rarc", "healthcare"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Office/Business",
+]
+dependencies = []
+
+[project.scripts]
+carcdecode = "carcdecode.cli:main"
+
+[tool.setuptools]
+packages = ["carcdecode"]
